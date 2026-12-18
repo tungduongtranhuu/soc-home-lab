@@ -1,3 +1,4 @@
 *.exe
 *.env
 *password*
+CLAUDE.md
